@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exact Weather App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@4.6.0/dist/full.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <!-- NavBar -->
+
+    <nav class="p-4 bg-blue-400/50 flex justify-between items-center">
+      <div class="flex items-center overflow-hidden h-16">
+        <!-- Logo -->
+        <img src="./images/logo.png" alt="logo" class="h-32 w-auto" />
+      </div>
+      <div>
+        <ul
+          class="flex items-center md:gap-6 gap-4 font-semibold md:text-lg text-sm text-blue-600"
+        >
+          <li>
+            <a href="index.html" class="hover:text-white">Home</a>
+          </li>
+
+          <!-- Search bar -->
+          <li>
+            <input
+              type="text"
+              placeholder="Search Weather..."
+              class="rounded-md md:text-lg text-sm"
+            />
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Cover Photo -->
+    <div
+      class="h-screen bg-cover bg-center flex items-center justify-center"
+      style="background-image: url('./images/banner.png')"
+    >
+      <!-- Sign Up -->
+      <div
+        class="bg-white/20 backdrop-blur-md p-8 rounded-xl shadow-xl w-full md:max-w-md max-w-sm"
+      >
+        <h2 class="md:text-3xl text-2xl font-bold mb-4 text-white text-center">
+          Login
+        </h2>
+
+        <p class="text-center text-white font-semibold mb-5">
+          Please login with your details...
+        </p>
+
+        <form id="login-form" class="flex flex-col space-y-3">
+          <p class="text-white">Type a username here:</p>
+          <input
+            id="login-username"
+            type="text"
+            placeholder="Username..."
+            class="p-3 rounded-lg text-black"
+            required
+          />
+          <p class="text-white">Type your password here:</p>
+          <input
+            id="login-password"
+            type="password"
+            placeholder="Password..."
+            class="p-3 rounded-lg text-black"
+            required
+          />
+        </form>
+        <div class="flex justify-center m-4">
+          <button
+            id="login-button"
+            class="text-white bg-white/30 px-6 py-3 rounded-md hover:bg-white/40"
+          >
+            Login
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer
+      class="font-semibold p-4 bg-blue-500/50 text-blue-600 text-center w-full"
+    >
+      &copy; Asif Nahyan Kabir 2025
+    </footer>
+  </body>
+
+  <script src="login.js"></script>
+</html>

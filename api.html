@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exact Weather App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@4.6.0/dist/full.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <!-- NavBar -->
+
+    <nav class="p-4 bg-blue-400/50 flex justify-between items-center">
+      <div class="flex items-center overflow-hidden h-16">
+        <!-- Logo -->
+        <img src="./images/logo.png" alt="logo" class="h-32 w-auto" />
+      </div>
+      <div>
+        <ul
+          class="flex items-center md:gap-6 gap-4 font-semibold md:text-lg text-sm text-blue-600"
+        >
+          <li>
+            <a href="index.html" class="hover:text-white">Home</a>
+          </li>
+          <li>
+            <a href="login.html" class="hover:text-white">Logout</a>
+          </li>
+
+          <!-- Search bar -->
+          <li>
+            <input
+              type="text"
+              placeholder="Search Weather..."
+              class="rounded-md md:text-lg text-sm"
+            />
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Cover Photo -->
+    <div
+      class="h-screen bg-cover bg-center flex items-center justify-center"
+      style="background-image: url('./images/banner.png')"
+    >
+      <div
+        class="bg-white/20 backdrop-blur-md p-8 rounded-xl shadow-xl w-full md:max-w-md max-w-sm"
+      >
+        <p class="text-white font-semibold">Name of a city:</p>
+        <br />
+        <input
+          id="cityInput"
+          type="text"
+          placeholder="Enter city"
+          class="rounded-md"
+        />
+        <br /><br />
+        <button
+          id="btn"
+          class="p-2 bg-blue-500 rounded-md text-white font-semibold mb-4"
+        >
+          Get Weather
+        </button>
+
+        <p id="output" class="text-white font-semibold"></p>
+      </div>
+    </div>
+
+    <script src="api.js"></script>
+
+    <footer
+      class="font-semibold p-4 bg-blue-500/50 text-blue-600 text-center w-full"
+    >
+      &copy; Asif Nahyan Kabir 2025
+    </footer>
+  </body>
+
+  <script src="api.js"></script>
+</html>
